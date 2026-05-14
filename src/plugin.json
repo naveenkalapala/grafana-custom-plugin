@@ -1,0 +1,24 @@
+{
+  "type": "panel",
+  "name": "Custom Metrics Visualization",
+  "id": "custom-metrics-panel",
+  "info": {
+    "author": {
+      "name": "Monitoring Team",
+      "url": "https://grafana.com"
+    },
+    "description": "Interactive custom panel plugin for beautiful Prometheus metrics visualization",
+    "links": [],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2026-05-13"
+  },
+  "dependencies": {
+    "grafanaVersion": "8.0.0",
+    "plugins": []
+  }
+}
